@@ -1,0 +1,29 @@
+	.global feblen
+	.type feblen,%function
+feblen:
+	push {r1-r3}
+	push {lr}
+	mov r3,r0
+	mov r2,#0
+	mov r1,#4
+	bl  modsub
+	cmp r0,#0
+	bne ans
+	mov r2,#1
+	mov r0,r3
+	mov r1,#100
+	bl  modsub
+	cmp r0,#0
+	bne ans
+	mov r2,#0
+	mov r0,r3
+	mov r1,#400
+	bl  modsub
+	cmp r0,#0
+	bne ans
+	mov r2,#1
+ans:
+	mov r0,r2
+	pop {lr}
+	pop {r1-r3}
+	bx lr
