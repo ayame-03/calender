@@ -72,6 +72,8 @@ $ ./a.out 2025 10
 ```
 
 ## 3. Functional extension
+Added headers for month names and days of the week.
+
 ```
 $ cal 10 2025
     October 2025
@@ -82,4 +84,3 @@ Su Mo Tu We Th Fr Sa
 19 20 21 22 23 24 25
 26 27 28 29 30 31   
 ```
-
